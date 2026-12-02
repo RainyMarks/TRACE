@@ -1,0 +1,5 @@
+# Weights are distributed as GitHub Release assets, not tracked in git.
+release_assets/
+*.pth
+*.pt
+*.npz
